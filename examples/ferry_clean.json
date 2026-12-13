@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "events": [
+    {"id": "sealed-notice-delivered", "kind": "delivery", "tick": 10, "npc": "ferrymaster", "fact": "ferry.closed"},
+    {"id": "report-after-notice", "kind": "reference", "tick": 11, "npc": "ferrymaster", "fact": "ferry.closed"}
+  ]
+}
